@@ -54,7 +54,7 @@
     "react": "^19.2.8",
     "react-aria-components": "^1.22.1",
     "react-dom": "^19.2.8",
-    "react-router": "^8.4.0",
+    "react-router": "^8.5.1",
     "sonner": "^2.0.8",
     "zod": "^4.6.6"
   },
